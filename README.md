@@ -26,6 +26,7 @@ Explorá diez épocas, completá misiones y resolvé archivos con preguntas adap
 ## Índice
 
 - [Sobre el juego](#sobre-el-juego)
+- [Uso de IA](#uso-de-ia)
 - [Capturas](#capturas)
 - [Características](#características)
 - [Épocas y campaña](#épocas-y-campaña)
@@ -54,6 +55,10 @@ los contenidos.
 > **Estado:** beta educativa. La última publicación es la
 > [0.9.2](https://github.com/RenzoLeporace/crono-runner/releases); la **0.9.3** está en
 > desarrollo en `main`.
+
+## Uso de IA
+
+Se utilizó IA (Codex) como apoyo durante la implementación, depuración, pruebas y documentación. La dirección del proyecto y las decisiones de diseño fueron definidas por Renzo Leporace; las comprobaciones funcionales quedan documentadas en el repositorio.
 
 ## Capturas
 
